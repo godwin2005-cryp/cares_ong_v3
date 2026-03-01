@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CARES ONG</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="animations.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="header glass-header">
+        <nav class="nav container">
+            <a href="index.html" class="logo-modern">
+                <div class="logo-icon">
+                    <img src="imageA.jpg" alt="CARES ONG" class="logo-img">
+                </div>
+                <div class="logo-text-container">
+                    <span class="logo-text">CARES <span class="logo-highlight">ONG</span></span>
+                    <span class="logo-subtitle">Cercle d'Actions pour la Résilience Ecologique et Sociale</span>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="about.html" class="nav-link">À propos</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="page-header-overlay"></div>
+            <div class="container">
+                <h1>Contactez-nous</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Accueil</a>
+                    <span>/</span>
+                    <span>Contact</span>
+                </nav>
+            </div>
+        </section>
+
+        <section class="contact-section section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 class="section-title">Nos coordonnées</h2>
+                        <p class="contact-desc">N'hésitez pas à nous contacter pour toute information ou demande de
+                            collaboration. Notre équipe se fera un plaisir de vous répondre.</p>
+
+                        <div class="info-cards stagger-container">
+                            <div class="info-card">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 64 64" width="24" height="24">
+                                        <circle cx="32" cy="24" r="12" fill="none" stroke="currentColor"
+                                            stroke-width="3" />
+                                        <path d="M32 36 L32 56" stroke="currentColor" stroke-width="3" />
+                                        <path d="M20 48 L32 56 L44 48" stroke="currentColor" stroke-width="3"
+                                            fill="none" />
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Adresse</h4>
+                                    <p>Rue 2846 – Carré 1893, Immeuble OUEDJISSIN</p>
+                                    <p>Quartier Yénawa ZOGBO, 02 BP 1181 Porto-Novo (BENIN)</p>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 64 64" width="24" height="24">
+                                        <rect x="12" y="12" width="40" height="40" rx="8" fill="none"
+                                            stroke="currentColor" stroke-width="3" />
+                                        <path d="M20 20 L32 32 L44 20" stroke="currentColor" stroke-width="2"
+                                            fill="none" />
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>E-mail</h4>
+                                    <p>cares_ong@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <div class="info-icon">
+                                    <svg viewBox="0 0 64 64" width="24" height="24">
+                                        <path
+                                            d="M48 40 C48 40 44 36 40 36 C36 36 36 40 36 40 C36 40 32 44 28 40 C24 36 24 32 24 32 C24 32 28 28 24 24 C20 20 16 24 16 24 C16 24 12 28 16 36 C20 44 28 48 32 48 C36 48 44 44 48 40"
+                                            fill="none" stroke="currentColor" stroke-width="3" />
+                                    </svg>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Téléphone</h4>
+                                    <p>(+229) 94 03 28 67</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-hours">
+                            <h4>Heures d'ouverture</h4>
+                            <p>Lundi - Vendredi : 8h00 - 17h00</p>
+                            <p>Samedi : 9h00 - 12h00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm">
+                            <h3>Envoyez-nous un message</h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Nom complet *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">E-mail *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Sujet *</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Service concerné</label>
+                                <select id="service" name="service">
+                                    <option value="">Sélectionnez un service</option>
+                                    <option value="evaluation">Évaluation environnementale et sociale</option>
+                                    <option value="suivi">Contrôle et suivi des projets</option>
+                                    <option value="faisabilite">Étude de faisabilité</option>
+                                    <option value="renforcement">Renforcement de capacités</option>
+                                    <option value="conseil">Appui & Conseils</option>
+                                    <option value="restauration">Restauration des milieux dégradés</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full magnetic ripple">Envoyer le
+                                message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.5!2d2.44!3d6.37!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x102354d0c4d5f1c7%3A0xbe1997c13a103a5f!2sCotonou%2C%20B%C3%A9nin!5e0!3m2!1sfr!2s!4v1"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="footer-grid-modern">
+                <div class="footer-brand-modern">
+                    <a href="index.html" class="logo-modern">
+                        <div class="logo-icon">
+                            <img src="logo.jpg" alt="CARES ONG" class="logo-img">
+                        </div>
+                        <div class="logo-text-container">
+                            <span class="logo-text">CARES <span class="logo-highlight">ONG</span></span>
+                            <span class="logo-subtitle">Cercle d'Actions pour la Résilience Ecologique et Sociale</span>
+                        </div>
+                    </a>
+                    <p class="footer-desc">Initiative pour la Résilience Écologique et Sociale - Bénin</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links-modern">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-modern">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Rue 2846 – Carré 1893, Immeuble OUEDJISSIN – Quartier
+                        Yénawa ZOGBO, 02 BP 1181 Porto-Novo (BENIN)</p>
+                    <p><i class="fas fa-phone"></i> (+229) 94 03 28 67</p>
+                    <p><i class="fas fa-envelope"></i> cares_ong@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom-modern">
+                <p>&copy; 2026 CARES ONG. Tous droits réservés.</p>
+                <p class="footer-slogan">"Ensemble pour un Bénin plus vert et plus juste"</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animations.js"></script>
+</body>
+
+</html>
